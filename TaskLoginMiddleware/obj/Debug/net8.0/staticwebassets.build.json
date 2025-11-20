@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "Xge8xPTN7bJhBODHuvtmKD5OvLHWtAeGSBaaGt+EnYE=",
+  "Source": "TaskLoginMiddleware",
+  "BasePath": "_content/TaskLoginMiddleware",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
